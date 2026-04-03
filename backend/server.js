@@ -10,8 +10,10 @@ const authRoutes = require('./routes/authRoutes'); // <-- 1. IMPORT THE AUTH ROU
 const app = express();
 const PORT = process.env.PORT || 5000;
 
-app.use(cors());
-app.use(express.json());
+app.use(cors({
+  origin: ['http://localhost:5173', 'https://special-bharat-ecommerce.vercel.app'],
+  credentials: true
+}));
 
 mongoose.connect(process.env.MONGO_URI)
   .then(() => console.log('☁️  Connected to MongoDB Atlas Successfully!'))
