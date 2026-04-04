@@ -53,7 +53,7 @@ mongoose.connect(process.env.MONGO_URI)
 
         // 2. Insert the new sample products
         await Product.insertMany(sampleProducts);
-        console.log('✅ Loom sample products added successfully!');
+        console.log('✅ Sparsh sample products added successfully!');
         
         // 3. Disconnect and exit
         process.exit();

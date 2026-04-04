@@ -24,7 +24,7 @@ app.use('/api/products', productRoutes);
 app.use('/api/auth', authRoutes); // <-- 2. MOUNT THE AUTH ROUTES
 
 app.get('/api', (req, res) => {
-    res.json({ message: "Loom API is connected to the cloud!" });
+    res.json({ message: "Sparsh API is connected to the cloud!" });
 });
 
 app.listen(PORT, () => {
