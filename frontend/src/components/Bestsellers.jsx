@@ -8,7 +8,7 @@ const Bestsellers = () => {
   const { addToCart } = useCart(); // <-- Extract addToCart function
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/products')
+    fetch('https://special-bharat-ecommerce.onrender.com/api/products')
       .then(res => res.json())
       .then(data => {
         setProducts(data);

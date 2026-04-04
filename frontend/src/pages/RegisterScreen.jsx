@@ -18,7 +18,7 @@ const RegisterScreen = () => {
 
     try {
       const config = { headers: { 'Content-Type': 'application/json' } };
-      const { data } = await axios.post('http://localhost:5000/api/auth/register', { name, email, password }, config);
+      const { data } = await axios.post('https://special-bharat-ecommerce.onrender.com/api/auth/register', { name, email, password }, config);
       
       localStorage.setItem('userInfo', JSON.stringify(data));
       navigate('/');

@@ -18,7 +18,7 @@ const LoginScreen = () => {
     try {
       const config = { headers: { 'Content-Type': 'application/json' } };
       // Send data to our backend
-      const { data } = await axios.post('http://localhost:5000/api/auth/login', { email, password }, config);
+      const { data } = await axios.post('https://special-bharat-ecommerce.onrender.com/api/auth/login', { email, password }, config);
       
       // Save user info & token to local storage
       localStorage.setItem('userInfo', JSON.stringify(data));
