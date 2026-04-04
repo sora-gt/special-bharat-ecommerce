@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import React from 'react';
 
 const Hero = () => {
@@ -19,12 +20,12 @@ const Hero = () => {
             Discover therapy equipment, sensory products, educational toys, and daily living aids designed specifically for children with special needs. Making care accessible and affordable.
           </p>
           <div className="flex gap-4 pt-4">
-            <button className="bg-orange-500 hover:bg-orange-600 text-white px-8 py-3 rounded-lg font-semibold transition">
+           <Link to="/shop" className="bg-orange-500 text-white px-8 py-3 rounded-full font-medium flex items-center gap-2 hover:bg-orange-600 transition-colors">
               🛍️ Shop Now
-            </button>
-            <button className="bg-white border-2 border-gray-200 hover:border-gray-300 text-gray-700 px-8 py-3 rounded-lg font-semibold transition">
-              Explore Resources →
-            </button>
+              </Link>
+                <Link to="/resources" className="bg-white border-2 border-gray-200 hover:border-gray-300 text-gray-700 px-8 py-3 rounded-full font-medium flex items-center gap-2 transition-colors">
+                  Explore Resources →
+                 </Link>
           </div>
           <div className="flex gap-6 text-sm text-gray-500 pt-4">
             <span>🚚 Free Shipping 999+</span>
