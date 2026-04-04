@@ -10,7 +10,7 @@ const Testimonial = () => {
             "A child with special needs will inspire you to be a special parent. They don't need to be fixed; they need to be understood, accepted, and loved."
           </p>
           <p className="text-orange-100 mt-4 font-semibold">
-            ♡ — The Special Bharat Family
+            ♡ — The Loom Family
           </p>
         </div>
       </div>
@@ -18,13 +18,13 @@ const Testimonial = () => {
       {/* Testimonial Block */}
       <div className="py-16 px-8 bg-white text-center">
         <h2 className="text-3xl font-bold text-gray-900 mb-8">Trusted by Thousands of Families</h2>
-        <p className="text-gray-500 mb-10 text-sm">See what parents and caregivers are saying about their Special Bharat shopping experience.</p>
+        <p className="text-gray-500 mb-10 text-sm">See what parents and caregivers are saying about their Loom shopping experience.</p>
         
         <div className="max-w-3xl mx-auto bg-white border border-gray-100 shadow-lg rounded-3xl p-10 relative">
           <div className="text-orange-300 text-6xl absolute top-6 left-6 opacity-30 font-serif">"</div>
           <div className="text-yellow-400 text-xl mb-4">★★★★★</div>
           <p className="text-gray-700 text-lg md:text-xl leading-relaxed mb-8 italic relative z-10">
-            "Special Bharat has been a lifesaver! Finding quality therapy products used to be so difficult. Now I can order everything my son needs from one place. The sensory toys have made a huge difference in his daily routine."
+            "Loom has been a lifesaver! Finding quality therapy products used to be so difficult. Now I can order everything my son needs from one place. The sensory toys have made a huge difference in his daily routine."
           </p>
           
           <div className="flex flex-col items-center gap-2">

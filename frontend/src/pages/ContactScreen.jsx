@@ -23,7 +23,7 @@ const ContactScreen = () => {
             <h2 className="text-2xl font-bold text-gray-900">Hrithik Gupta</h2>
             <p className="text-gray-500 font-medium">Lead Developer | BCA Student</p>
             <p className="text-gray-600 mt-2">
-              Designed and developed the Special Bharat E-commerce platform to provide accessible, high-quality resources for special needs families.
+              Designed and developed the Loom E-commerce platform to provide accessible, high-quality resources for special needs families.
             </p>
           </div>
         </div>

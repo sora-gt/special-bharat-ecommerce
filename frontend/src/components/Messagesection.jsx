@@ -11,7 +11,7 @@ const MessageSection = () => {
           To All Our <span className="text-orange-500">Special</span> Families
         </h2>
         <p className="text-gray-600 max-w-3xl mx-auto mb-16 text-lg">
-          At Special Bharat, we understand your journey. These words are for you — the incredible parents, caregivers, and educators making a difference every day.
+          At Loom, we understand your journey. These words are for you — the incredible parents, caregivers, and educators making a difference every day.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">

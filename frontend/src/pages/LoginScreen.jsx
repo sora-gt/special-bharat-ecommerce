@@ -37,7 +37,7 @@ const LoginScreen = () => {
       <div className="max-w-md w-full bg-white rounded-3xl shadow-xl p-8 border border-gray-100">
         <div className="text-center mb-8">
           <h2 className="text-3xl font-black text-gray-900">Welcome Back</h2>
-          <p className="text-gray-500 mt-2 text-sm">Sign in to your Special Bharat account</p>
+          <p className="text-gray-500 mt-2 text-sm">Sign in to your Loom account</p>
         </div>
 
         {error && <div className="bg-red-50 text-red-500 p-3 rounded-lg text-sm text-center mb-6 font-medium">{error}</div>}

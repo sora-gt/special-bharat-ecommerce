@@ -37,7 +37,7 @@ const Navbar = ({ onOpenCart }) => {
           <div className="bg-orange-500 text-white p-1.5 rounded-lg">
             <span className="text-xl">🏪</span>
           </div>
-          <h1 className="text-lg md:text-xl font-black text-gray-900 tracking-tight">Special Bharat</h1>
+          <h1 className="text-lg md:text-xl font-black text-gray-900 tracking-tight">Loom</h1>
         </Link>
 
         {/* Navigation - Desktop */}
