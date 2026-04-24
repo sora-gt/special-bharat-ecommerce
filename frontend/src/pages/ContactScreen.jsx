@@ -2,42 +2,61 @@ import React from 'react';
 
 const ContactScreen = () => {
   return (
-    <div className="min-h-[80vh] bg-gray-50 pt-16 pb-24">
-      <div className="max-w-3xl mx-auto px-4 text-center mb-12">
-        <span className="bg-orange-100 text-orange-600 px-4 py-1 rounded-full text-sm font-medium mb-4 inline-block">
-          Project Details
-        </span>
-        <h1 className="text-5xl font-black text-gray-900 mb-4">
-          About the <span className="text-orange-500">Developer</span>
-        </h1>
+    <div className="p-8">
+      {/* Top Header Section */}
+      <div className="text-center mb-10">
+        <h1 className="text-3xl font-bold text-gray-900">Meet the Team</h1>
+        <p className="text-gray-500 mt-2">The developers behind the Sparsh E-commerce platform.</p>
       </div>
 
-      <div className="max-w-3xl mx-auto px-4 space-y-8">
+      {/* Team Grid Section */}
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-6xl mx-auto">
         
-        {/* Developer Section */}
-        <div className="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 flex items-center gap-6">
-          <div className="w-20 h-20 bg-orange-100 text-orange-500 rounded-full flex items-center justify-center text-3xl font-black">
-            HG
+        {/* Member 1: Chittransh */}
+        <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100 flex items-start space-x-4">
+          <div className="flex-shrink-0 w-12 h-12 bg-orange-100 text-orange-600 font-bold text-lg flex items-center justify-center rounded-full">
+            CS
           </div>
           <div>
-            <h2 className="text-2xl font-bold text-gray-900">Hrithik Gupta</h2>
-            <p className="text-gray-500 font-medium">Lead Developer | BCA Student</p>
-            <p className="text-gray-600 mt-2">
-              Designed and developed the Sparsh E-commerce platform to provide accessible, high-quality resources for special needs families.
-            </p>
+            <h2 className="text-xl font-bold text-gray-900">Chittransh Saxena</h2>
+            <p className="text-sm text-gray-500 font-medium">Developer | BCA Student</p>
+            <p className="text-sm text-gray-600 mt-2">Designed and developed the Sparsh platform to provide accessible, high-quality resources for special needs families.</p>
           </div>
         </div>
 
-        {/* Project Guide Section */}
-        <div className="bg-white p-8 rounded-3xl shadow-sm border border-gray-100">
-          <h2 className="text-2xl font-bold text-gray-900 mb-2">Project Guide</h2>
-          <p className="text-gray-500 font-medium mb-6">[Insert Guide's Name Here]</p>
-          
-          <div className="bg-orange-50 p-6 rounded-2xl border border-orange-100 relative">
-            <span className="absolute -top-4 left-6 text-4xl bg-orange-50 px-2 text-orange-300">"</span>
-            <p className="text-gray-700 italic relative z-10 pt-2">
-              "[Insert your guide's comments or feedback here. This space is perfect for an official endorsement or a note on the technical execution of the project.]"
-            </p>
+        {/* Member 2: Hrithik */}
+        <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100 flex items-start space-x-4">
+          <div className="flex-shrink-0 w-12 h-12 bg-orange-100 text-orange-600 font-bold text-lg flex items-center justify-center rounded-full">
+            HG
+          </div>
+          <div>
+            <h2 className="text-xl font-bold text-gray-900">Hrithik Gupta</h2>
+            <p className="text-sm text-gray-500 font-medium">Developer | BCA Student</p>
+            <p className="text-sm text-gray-600 mt-2">Designed and developed the Sparsh platform to provide accessible, high-quality resources for special needs families.</p>
+          </div>
+        </div>
+
+        {/* Member 3: Kartik */}
+        <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100 flex items-start space-x-4">
+          <div className="flex-shrink-0 w-12 h-12 bg-orange-100 text-orange-600 font-bold text-lg flex items-center justify-center rounded-full">
+            KP
+          </div>
+          <div>
+            <h2 className="text-xl font-bold text-gray-900">Kartik Paltani</h2>
+            <p className="text-sm text-gray-500 font-medium">Developer | BCA Student</p>
+            <p className="text-sm text-gray-600 mt-2">Designed and developed the Sparsh platform to provide accessible, high-quality resources for special needs families.</p>
+          </div>
+        </div>
+
+        {/* Member 4: Krishna */}
+        <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100 flex items-start space-x-4">
+          <div className="flex-shrink-0 w-12 h-12 bg-orange-100 text-orange-600 font-bold text-lg flex items-center justify-center rounded-full">
+            KS
+          </div>
+          <div>
+            <h2 className="text-xl font-bold text-gray-900">Krishna Kant Sharma</h2>
+            <p className="text-sm text-gray-500 font-medium">Developer | BCA Student</p>
+            <p className="text-sm text-gray-600 mt-2">Designed and developed the Sparsh platform to provide accessible, high-quality resources for special needs families.</p>
           </div>
         </div>
 
